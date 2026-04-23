@@ -1,0 +1,207 @@
+h6 {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	display: flex;
+	justify-content: center;
+}
+
+div#container {
+	width: 810px;
+	background-color: #fff;
+	border-radius: 8px;
+	margin: 10px auto;
+	padding: 10px;
+	box-shadow: 1px 1px 2px #a2a2a2, -1px -1px 2px #a2a2a2;
+}
+
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
+	background:black;
+	font-family:Verdana, Arial, sans-serif; /*defaul font is verdana*/
+}
+
+/* ================= MAIN WRAPPER ================= */
+
+#homepage{
+    width:90%;
+    max-width:1000px; /*prevents the website from breaking when zoomed in (CTRL +)*/
+    min-width:1000px; /*prevents the website from breaking when zoomed out (CTRL -)*/
+	background:#f4f4f4;
+	border-radius:8px;
+	padding:15px;
+	box-shadow:0 0 5px rgba(0,0,0,0.8); /*main content shadow*/
+}
+
+/* ================= TOP BAR ================= */
+
+.topbar{
+	display:flex;
+	justify-content:space-between;
+	align-items:center;
+}
+.topbar img{
+	margin-top: 10px;
+	width: 150px
+}
+
+
+
+/* ================= HEADER IMAGE ================= */
+
+.header{
+	position:relative;
+
+}
+
+.header img{ /*header background*/
+	width:100%;
+	height: auto;
+	display:block;
+}
+
+.header-title{ /*HAYDEN PLANETARIUM*/
+	position:absolute;
+    top: 12%; /*keeps the text position sclaed with the image*/
+    left: 4%;
+	color:white;
+	font-size:2.75rem; /*keeps the size of the text scaled with the image*/
+	letter-spacing:6px;
+}
+
+.header-sub{ /*bottom header text*/
+	position:absolute;
+    bottom: 10%; /*keeps the text position sclaed with the image*/
+    right: 4%;
+	color:white;
+	font-style:italic;
+	font-weight:bold;
+	font-size: 1rem;  /*keeps the size of the text scaled with the image*/
+}
+
+/* ================= MAIN NAV ================= */
+
+.main-nav{
+	background:linear-gradient(blueviolet,black); /*makeas the gradient backgorund for the main nav*/
+}
+
+.main-nav ul{
+	list-style:none;
+	display:flex;
+	justify-content:center;
+}
+
+.main-nav li{
+	color: #0066aa;
+	font-size: 18px;
+	padding:5px 5px;
+}
+
+.main-nav a{
+	color:white;
+	text-decoration:none;
+	font-weight:bold;
+	font-size:14px;
+}
+
+.main-nav a:hover{ /*hover effects*/
+	color: #CCC;
+	text-decoration:underline;
+}
+
+.main-nav a:focus{ /*focus effects*/
+	color: #CCC;
+	text-decoration:underline;
+}
+
+/* ================= CONTENT AREA ================= */
+
+.content-wrapper{
+	display:flex;
+	padding:0px;
+	background:white;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content{
+	flex:1;
+	padding:0 30px;
+}
+
+.breadcrumb{ /*page selector aka page breadcrumb*/
+	font-size:12px;
+	color:#666;
+	margin-bottom:10px;
+	margin: 3px;
+}
+
+.main-content h1{
+	padding-top: 25px;
+	font-size:26px;
+	margin-bottom:10px;
+}
+
+.main-content h2{
+	font-size: 1em; /*same size as h4*/
+	border-top: solid 3px;
+	border-color: #BBB;
+	padding-top: 10px;
+	margin-bottom:15px;
+}
+
+.main-content img{
+	width: 640px;
+	height: 360px;
+	padding: 5px;
+	line-height:1.8;
+	margin-bottom:15px;
+	font-size:15px;
+}
+
+.main-content a{
+	color:#0066aa;
+	font-weight:bold;
+	text-decoration:none;
+}
+.main-content a:hover{/*hover effect on all links on the main page*/
+	text-decoration: underline;
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer{
+	text-align:center;
+	padding:15px;
+	font-size:12px;
+	color:#555;
+	background: #FFF;
+}
+
+footer a{
+	color:#0066aa;
+	text-decoration:none;
+	margin:0 5px;
+}
+footer a:hover{
+	color: #000;
+	text-decoration: underline;
+}
+footer b{ /*address on the footer*/
+	color:#808080;
+	text-decoration:none;
+	margin:0 5px;
+}
